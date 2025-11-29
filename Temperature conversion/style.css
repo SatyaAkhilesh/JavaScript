@@ -1,0 +1,46 @@
+body{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    background-color: greenyellow;
+ } 
+ form{
+    text-align: center;
+    background-color: Yellow;
+    max-width: 350px;
+    margin: auto;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 5px 5px 15px red;
+
+
+ }
+ #textbox{
+    width: 200px;
+    height: 25px;
+    border-radius: 5px;
+    border: 2px solid black;
+    text-align: center;
+    margin-top: 15px;
+ }
+ label{
+    font-size: 15px;
+    font-weight: bold;
+ }
+button{
+    margin-top: 15px;
+    width: 100px;
+    height: 30px;
+    border-radius: 5px;
+    border: 2px solid black;
+    font-weight: bold;
+    background-color:orange;
+    cursor: pointer;
+}
+button:hover{
+    background-color: red;
+    color: white;
+}
+#result{
+    margin-top: 20px;
+    font-size: 20px;
+    font-weight: bold;
+}
