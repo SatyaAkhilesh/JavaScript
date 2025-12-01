@@ -1,0 +1,2 @@
+Synchronous = Executes line by line consecutively in a sequential manner 
+code that waits for an operation to complete
